@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#020005">
+  <meta name="description" content="小jio为你写的新年粒子烟花与爱心">
+  <title>小jio祝你新年快乐</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/package/build/three.module.js",
+        "three/addons/": "./vendor/package/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="experience" aria-live="polite">
+    <section id="welcome" class="stage stage-visible" aria-label="开始">
+      <div class="welcome-aura" aria-hidden="true"></div>
+      <p class="eyebrow">A LITTLE SURPRISE</p>
+      <button id="start-button" class="start-button" type="button">
+        <span>点这里</span>
+        <i aria-hidden="true"></i>
+      </button>
+      <p class="hint">戴上耳机，效果更梦幻</p>
+    </section>
+
+    <section id="intro" class="stage" aria-label="告白">
+      <div class="intro-line" aria-hidden="true"></div>
+      <h1 id="intro-copy">看小jio为你写的爱</h1>
+      <p>LOVE, WRITTEN IN STARLIGHT</p>
+    </section>
+
+    <section id="wish" class="stage" aria-label="新年祝福">
+      <canvas id="text-particles" aria-hidden="true"></canvas>
+      <p class="wish-caption">EVERY SPARKLE IS A WISH FOR YOU</p>
+    </section>
+
+    <section id="universe" class="stage" aria-label="3D粒子烟花与爱心">
+      <div id="three-root" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="universe-copy">
+        <p class="universe-kicker">HAPPY NEW YEAR</p>
+        <h2>愿新的一年<br><span>万事胜意，爱意长存</span></h2>
+      </div>
+      <p id="interaction-tip" class="interaction-tip">点击夜空放烟花 · 拖动旋转爱心</p>
+      <button id="replay-button" class="replay-button" type="button" aria-label="重新播放">
+        <span aria-hidden="true">↻</span> 再看一次
+      </button>
+    </section>
+
+    <div id="loader" class="loader" role="status" aria-label="正在加载三维场景">
+      <i></i><i></i><i></i>
+    </div>
+  </main>
+
+  <noscript>请开启 JavaScript 以观看粒子动画。</noscript>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
